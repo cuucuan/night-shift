@@ -61,3 +61,12 @@ sample-repo/        demo target with intentional drift (broken links, TODO/FIXME
 test/               unit tests + pull-the-plug resume test
 runs/ reports/ state/   generated at runtime (gitignored)
 ```
+
+## Built with
+- **Tirion** (Sonar's coding agent) — primary build tool for this project.
+- **Omega** (`@future-agi/omega-core` 1.9.0) — runtime memory: every
+  checkpointed unit is mirrored into Omega `FileMemoryStore` (scope
+  `agent`, agentId `night-shift`) and recalled on resume. No API key
+  needed for local Omega memory.
+- Other AI tooling used during the hackathon is disclosed here per rules:
+  an LLM coding assistant helped scaffold and wire the Omega adapter.

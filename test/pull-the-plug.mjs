@@ -23,8 +23,8 @@ const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const waitExit = (child) => new Promise((resolve) => child.on('exit', resolve));
 
 // Phase 1: slow interval, kill -9 after ~2 units are checkpointed.
-const first = run(['--target', './sample-repo', '--interval-ms', '500', '--fresh']);
-await sleep(1400);
+const first = run(['--target', './sample-repo', '--interval-ms', '2000', '--fresh']);
+await sleep(9000); // omega-core import takes a few seconds before unit 1
 first.child.kill('SIGKILL');
 await waitExit(first.child);
 const mid = JSON.parse(readFileSync(checkpoint, 'utf8'));

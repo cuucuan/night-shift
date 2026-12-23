@@ -1,24 +1,46 @@
 /**
- * Omega adapter (@future-agi/omega-core, sdk/memory).
+ * Omega adapter (@future-agi/omega-core 1.9.0).
  *
- * Real path: when the package is installed (npm install on a machine with
- * registry access) and OMEGA_API_KEY is set, crew memory is mirrored into
- * Omega memory. Fallback path: no package / no key -> local disk checkpoint
- * is the memory, so the crew still runs and resumes with zero dependencies.
+ * Real path: FileMemoryStore from omega-core (local, no API key needed)
+ * mirrors every checkpointed unit into Omega memory under scope "agent".
+ * Fallback path: package not installed -> disk checkpoint is the memory,
+ * so the crew still runs and resumes with zero dependencies.
  * The dynamic import is guarded on purpose; never make it a static import.
  */
 export async function createMemory(log) {
-  if (!process.env.OMEGA_API_KEY) {
-    log('omega', 'fallback mode: OMEGA_API_KEY unset, disk checkpoint is memory');
-    return { mode: 'fallback', async remember() {}, async recall() { return null; } };
-  }
   try {
-    const omega = await import('@future-agi/omega-core');
-    log('omega', `loaded @future-agi/omega-core exports: ${Object.keys(omega).join(',') || '(none)'}`);
-    // TODO(submit): wire the installed sdk/memory client here once its exact
-    // constructor is verified against the installed version on the build box.
-    // Deliberately not guessed: a wrong constructor would break resume.
-    return { mode: 'omega', async remember() {}, async recall() { return null; } };
+    const { FileMemoryStore } = await import('@future-agi/omega-core');
+    const store = new FileMemoryStore(
+      new URL('../state/omega-memory.json', import.meta.url).pathname,
+    );
+    const hits = await store.search({
+      text: 'night-shift unit',
+      scopes: ['agent'],
+      agentId: 'night-shift',
+      limit: 5,
+    });
+    log('omega', `FileMemoryStore active (omega-core), recall hits=${hits.length}`);
+    return {
+      mode: 'omega',
+      async remember(entry) {
+        await store.put({
+          scope: 'agent',
+          agentId: 'night-shift',
+          content: `night-shift unit cursor=${entry.cursor} file=${entry.file} findings=${entry.findings}`,
+          tags: ['night-shift'],
+          importance: 0.6,
+        });
+      },
+      async recall(text) {
+        const found = await store.search({
+          text,
+          scopes: ['agent'],
+          agentId: 'night-shift',
+          limit: 5,
+        });
+        return found.map((hit) => hit.record.content);
+      },
+    };
   } catch (error) {
     log('omega', `fallback mode: omega-core unavailable (${error.code || error.message})`);
     return { mode: 'fallback', async remember() {}, async recall() { return null; } };
@@ -26,7 +48,8 @@ export async function createMemory(log) {
 }
 
 export function tirionStatus(log) {
-  const ready = Boolean(process.env.TIRION_API_KEY);
-  log('tirion', ready ? 'TIRION_API_KEY present' : 'fallback mode: TIRION_API_KEY unset');
-  return ready;
+  // Tirion is the build-time coding agent (BYO model, no Tirion API key);
+  // the crew itself runs on Omega. See README "Built with".
+  log('tirion', 'build agent: Tirion (see README), runtime: Omega');
+  return true;
 }
