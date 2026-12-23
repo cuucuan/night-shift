@@ -1,0 +1,166 @@
+# Redacted for public repo: private workspace paths replaced, timestamps and unit counts unchanged.
+2026-12-23T08:39:40.782Z [crew] START run=run-2026-12-23T08-39-40-777Z target=../ intervalMs=160000
+2026-12-23T08:39:40.783Z [crew] run log: [redacted-path]
+2026-12-23T08:39:40.790Z [tirion] fallback mode: TIRION_API_KEY unset
+2026-12-23T08:39:40.790Z [omega] fallback mode: OMEGA_API_KEY unset, disk checkpoint is memory
+2026-12-23T08:39:40.939Z [scanner] units=141 alreadyCompleted=0
+2026-12-23T08:39:40.959Z [scanner] unit 1/141 [redacted-project] findings=0
+2026-12-23T08:42:21.007Z [scanner] unit 2/141 [redacted-project] findings=0
+2026-12-23T08:45:01.047Z [scanner] unit 3/141 [redacted-project]/repo/.github/ISSUE_TEMPLATE/bounty.md findings=0
+2026-12-23T08:47:41.073Z [scanner] unit 4/141 [redacted-project]/repo/.github/pull_request_template.md findings=0
+2026-12-23T08:50:21.081Z [scanner] unit 5/141 [redacted-project]/repo/.github/workflows/bounty-check.yml findings=0
+2026-12-23T08:53:01.146Z [scanner] unit 6/141 [redacted-project]/repo/AGENTS.md findings=0
+2026-12-23T08:54:08.607Z [crew] SIGTERM: checkpoint saved at cursor=6, exiting
+2026-12-23T08:54:10.837Z [crew] RESUME run=run-2026-12-23T08-39-40-777Z cursor=6/141 resumes=1
+2026-12-23T08:54:10.838Z [crew] run log: [redacted-path]
+2026-12-23T08:54:10.842Z [tirion] build agent: Tirion (see README), runtime: Omega
+2026-12-23T08:54:27.495Z [omega] FileMemoryStore active (omega-core), recall hits=0
+2026-12-23T08:54:27.507Z [scanner] units=141 alreadyCompleted=6
+2026-12-23T08:54:28.352Z [scanner] unit 7/141 [redacted-project]/repo/bounties/env-defaults/check.yml findings=0
+2026-12-23T08:57:08.747Z [scanner] unit 8/141 [redacted-project]/repo/bounties/near-miss/check.yml findings=0
+2026-12-23T08:59:48.926Z [scanner] unit 9/141 [redacted-project]/repo/bounties/negatable-flags/check.yml findings=0
+2026-12-23T09:02:29.105Z [scanner] unit 10/141 [redacted-project]/repo/bounties/prefix-match/check.yml findings=0
+2026-12-23T09:05:09.370Z [scanner] unit 11/141 [redacted-project]/repo/bounties/repeat-options/check.yml findings=0
+2026-12-23T09:07:49.605Z [scanner] unit 12/141 [redacted-project]/repo/bounties/short-clusters/check.yml findings=0
+2026-12-23T09:10:29.852Z [scanner] unit 13/141 [redacted-project]/repo/bounties/value-choices/check.yml findings=0
+2026-12-23T09:13:10.048Z [scanner] unit 14/141 [redacted-project]/repo/bounties/value-types/check.yml findings=0
+2026-12-23T09:15:50.311Z [scanner] unit 15/141 [redacted-project]/repo/BOUNTIES.md findings=0
+2026-12-23T09:18:30.476Z [scanner] unit 16/141 [redacted-project]/repo/CLAUDE.md findings=0
+2026-12-23T09:21:10.708Z [scanner] unit 17/141 [redacted-project]/repo/CONTRIBUTING.md findings=0
+2026-12-23T09:23:50.951Z [scanner] unit 18/141 [redacted-project]/repo/README.md findings=0
+2026-12-23T09:26:31.213Z [scanner] unit 19/141 [redacted-project] findings=0
+2026-12-23T09:29:11.582Z [scanner] unit 20/141 [redacted-path] findings=0
+2026-12-23T09:31:52.086Z [scanner] unit 21/141 [redacted-path] findings=31
+2026-12-23T09:34:32.348Z [scanner] unit 22/141 [redacted-path] findings=0
+2026-12-23T09:37:12.562Z [scanner] unit 23/141 [redacted-path] findings=0
+2026-12-23T09:39:52.823Z [scanner] unit 24/141 [redacted-path] findings=0
+2026-12-23T09:42:33.070Z [scanner] unit 25/141 [redacted-path] findings=0
+2026-12-23T09:45:13.309Z [scanner] unit 26/141 [redacted-path] findings=0
+2026-12-23T12:41:09.307Z [crew] RESUME run=run-2026-12-23T08-39-40-777Z cursor=26/141 resumes=2
+2026-12-23T12:41:09.325Z [crew] run log: [redacted-path]
+2026-12-23T12:41:09.325Z [tirion] build agent: Tirion (see README), runtime: Omega
+2026-12-23T12:41:20.829Z [omega] FileMemoryStore active (omega-core), recall hits=5
+2026-12-23T12:41:20.832Z [scanner] units=141 alreadyCompleted=26
+2026-12-23T12:41:21.251Z [scanner] unit 27/141 [redacted-path] findings=1
+2026-12-23T12:42:31.500Z [scanner] unit 28/141 [redacted-path] findings=1
+2026-12-23T12:43:00.091Z [crew] SIGTERM: checkpoint saved at cursor=28, exiting
+2026-12-23T18:40:22.761Z [crew] RESUME run=run-2026-12-23T08-39-40-777Z cursor=28/141 resumes=3
+2026-12-23T18:40:22.793Z [crew] run log: [redacted-path]
+2026-12-23T18:40:22.797Z [tirion] build agent: Tirion (see README), runtime: Omega
+2026-12-23T18:40:36.184Z [omega] FileMemoryStore active (omega-core), recall hits=5
+2026-12-23T18:40:36.185Z [scanner] units=141 alreadyCompleted=28
+2026-12-23T18:40:36.376Z [scanner] unit 29/141 [redacted-path] findings=1
+2026-12-23T18:40:37.659Z [scanner] unit 30/141 [redacted-path] findings=1
+2026-12-23T18:40:38.710Z [scanner] unit 31/141 [redacted-path] findings=1
+2026-12-23T18:40:39.773Z [scanner] unit 32/141 [redacted-path] findings=1
+2026-12-23T18:40:40.820Z [scanner] unit 33/141 [redacted-path] findings=1
+2026-12-23T18:40:41.960Z [scanner] unit 34/141 [redacted-path] findings=1
+2026-12-23T18:40:43.061Z [scanner] unit 35/141 [redacted-path] findings=1
+2026-12-23T18:40:44.161Z [scanner] unit 36/141 [redacted-path] findings=1
+2026-12-23T18:40:45.232Z [scanner] unit 37/141 [redacted-path] findings=1
+2026-12-23T18:40:46.320Z [scanner] unit 38/141 [redacted-path] findings=1
+2026-12-23T18:40:47.421Z [scanner] unit 39/141 [redacted-path] findings=1
+2026-12-23T18:40:48.524Z [scanner] unit 40/141 [redacted-path] findings=1
+2026-12-23T18:40:49.666Z [scanner] unit 41/141 [redacted-path] findings=1
+2026-12-23T18:40:50.729Z [scanner] unit 42/141 [redacted-path] findings=1
+2026-12-23T18:40:51.908Z [scanner] unit 43/141 [redacted-path] findings=1
+2026-12-23T18:40:53.003Z [scanner] unit 44/141 [redacted-path] findings=1
+2026-12-23T18:40:54.184Z [scanner] unit 45/141 [redacted-path] findings=1
+2026-12-23T18:40:55.260Z [scanner] unit 46/141 [redacted-path] findings=1
+2026-12-23T18:40:56.331Z [scanner] unit 47/141 [redacted-path] findings=1
+2026-12-23T18:40:57.473Z [scanner] unit 48/141 [redacted-path] findings=1
+2026-12-23T18:40:58.584Z [scanner] unit 49/141 [redacted-path] findings=1
+2026-12-23T18:40:59.712Z [scanner] unit 50/141 [redacted-path] findings=1
+2026-12-23T18:41:00.830Z [scanner] unit 51/141 [redacted-path] findings=1
+2026-12-23T18:41:01.961Z [scanner] unit 52/141 [redacted-path] findings=1
+2026-12-23T18:41:03.093Z [scanner] unit 53/141 [redacted-path] findings=1
+2026-12-23T18:41:04.193Z [scanner] unit 54/141 [redacted-path] findings=1
+2026-12-23T18:41:05.268Z [scanner] unit 55/141 [redacted-path] findings=1
+2026-12-23T18:41:06.360Z [scanner] unit 56/141 [redacted-path] findings=1
+2026-12-23T18:41:07.459Z [scanner] unit 57/141 [redacted-path] findings=1
+2026-12-23T18:41:08.664Z [scanner] unit 58/141 [redacted-path] findings=1
+2026-12-23T18:41:09.762Z [scanner] unit 59/141 [redacted-path] findings=1
+2026-12-23T18:41:10.906Z [scanner] unit 60/141 [redacted-path] findings=1
+2026-12-23T18:41:11.984Z [scanner] unit 61/141 [redacted-path] findings=1
+2026-12-23T18:41:13.257Z [scanner] unit 62/141 [redacted-path] findings=1
+2026-12-23T18:41:14.401Z [scanner] unit 63/141 [redacted-path] findings=1
+2026-12-23T18:41:15.489Z [scanner] unit 64/141 [redacted-path] findings=1
+2026-12-23T18:41:16.563Z [scanner] unit 65/141 [redacted-path] findings=1
+2026-12-23T18:41:17.629Z [scanner] unit 66/141 [redacted-path] findings=0
+2026-12-23T18:41:19.036Z [scanner] unit 67/141 [redacted-path] findings=18
+2026-12-23T18:41:20.126Z [scanner] unit 68/141 [redacted-path] findings=0
+2026-12-23T18:41:21.297Z [scanner] unit 69/141 [redacted-path] findings=2
+2026-12-23T18:41:22.358Z [scanner] unit 70/141 [redacted-path] findings=0
+2026-12-23T18:41:23.398Z [scanner] unit 71/141 [redacted-path] findings=0
+2026-12-23T18:41:24.477Z [scanner] unit 72/141 [redacted-path] findings=0
+2026-12-23T18:41:25.603Z [scanner] unit 73/141 [redacted-path] findings=0
+2026-12-23T18:41:26.775Z [scanner] unit 74/141 [redacted-path] findings=0
+2026-12-23T18:41:27.892Z [scanner] unit 75/141 [redacted-path] findings=0
+2026-12-23T18:41:29.216Z [scanner] unit 76/141 [redacted-path] findings=2
+2026-12-23T18:41:30.323Z [scanner] unit 77/141 [redacted-path] findings=0
+2026-12-23T18:41:31.409Z [scanner] unit 78/141 [redacted-path] findings=0
+2026-12-23T18:41:32.556Z [scanner] unit 79/141 [redacted-path] findings=20
+2026-12-23T18:41:33.614Z [scanner] unit 80/141 [redacted-path] findings=0
+2026-12-23T18:41:34.760Z [scanner] unit 81/141 [redacted-path] findings=2
+2026-12-23T18:41:35.902Z [scanner] unit 82/141 [redacted-path] findings=0
+2026-12-23T18:41:37.119Z [scanner] unit 83/141 [redacted-path] findings=0
+2026-12-23T18:41:38.172Z [scanner] unit 84/141 [redacted-path] findings=0
+2026-12-23T18:41:39.274Z [scanner] unit 85/141 [redacted-path] findings=0
+2026-12-23T18:41:40.372Z [scanner] unit 86/141 [redacted-path] findings=0
+2026-12-23T18:41:41.461Z [scanner] unit 87/141 [redacted-path] findings=0
+2026-12-23T18:41:42.666Z [scanner] unit 88/141 [redacted-path] findings=2
+2026-12-23T18:41:43.789Z [scanner] unit 89/141 [redacted-path] findings=0
+2026-12-23T18:41:44.881Z [scanner] unit 90/141 [redacted-path] findings=0
+2026-12-23T18:41:46.100Z [scanner] unit 91/141 [redacted-path] findings=50
+2026-12-23T18:41:47.185Z [scanner] unit 92/141 [redacted-path] findings=0
+2026-12-23T18:41:48.283Z [scanner] unit 93/141 [redacted-path] findings=2
+2026-12-23T18:41:49.389Z [scanner] unit 94/141 [redacted-path] findings=0
+2026-12-23T18:41:50.659Z [scanner] unit 95/141 [redacted-path] findings=0
+2026-12-23T18:41:51.760Z [scanner] unit 96/141 [redacted-path] findings=0
+2026-12-23T18:41:52.863Z [scanner] unit 97/141 [redacted-path] findings=0
+2026-12-23T18:41:53.979Z [scanner] unit 98/141 [redacted-path] findings=0
+2026-12-23T18:41:55.109Z [scanner] unit 99/141 [redacted-path] findings=0
+2026-12-23T18:41:56.364Z [scanner] unit 100/141 [redacted-path] findings=2
+2026-12-23T18:41:57.489Z [scanner] unit 101/141 [redacted-path] findings=0
+2026-12-23T18:41:58.597Z [scanner] unit 102/141 [redacted-path] findings=0
+2026-12-23T18:41:59.833Z [scanner] unit 103/141 [redacted-path] findings=27
+2026-12-23T18:42:00.978Z [scanner] unit 104/141 [redacted-path] findings=0
+2026-12-23T18:42:02.078Z [scanner] unit 105/141 [redacted-path] findings=2
+2026-12-23T18:42:03.163Z [scanner] unit 106/141 [redacted-path] findings=0
+2026-12-23T18:42:04.257Z [scanner] unit 107/141 [redacted-path] findings=0
+2026-12-23T18:42:05.393Z [scanner] unit 108/141 [redacted-path] findings=0
+2026-12-23T18:42:06.478Z [scanner] unit 109/141 [redacted-path] findings=0
+2026-12-23T18:42:07.586Z [scanner] unit 110/141 [redacted-path] findings=0
+2026-12-23T18:42:08.704Z [scanner] unit 111/141 [redacted-path] findings=0
+2026-12-23T18:42:09.987Z [scanner] unit 112/141 [redacted-path] findings=2
+2026-12-23T18:42:11.080Z [scanner] unit 113/141 [redacted-path] findings=0
+2026-12-23T18:42:12.183Z [scanner] unit 114/141 [redacted-project] findings=0
+2026-12-23T18:42:13.295Z [scanner] unit 115/141 night-shift/index.js findings=0
+2026-12-23T18:42:14.387Z [scanner] unit 116/141 night-shift/package.json findings=0
+2026-12-23T18:42:15.613Z [scanner] unit 117/141 night-shift/README.md findings=2
+2026-12-23T18:42:16.727Z [scanner] unit 118/141 night-shift/sample-repo/config.json findings=0
+2026-12-23T18:42:17.861Z [scanner] unit 119/141 night-shift/sample-repo/docs/setup.md findings=2
+2026-12-23T18:42:18.964Z [scanner] unit 120/141 night-shift/sample-repo/ISSUES.md findings=3
+2026-12-23T18:42:20.064Z [scanner] unit 121/141 night-shift/sample-repo/notes.txt findings=1
+2026-12-23T18:42:21.161Z [scanner] unit 122/141 night-shift/sample-repo/README.md findings=3
+2026-12-23T18:42:22.288Z [scanner] unit 123/141 night-shift/src/checkpoint.js findings=0
+2026-12-23T18:42:23.462Z [scanner] unit 124/141 night-shift/src/logger.js findings=0
+2026-12-23T18:42:24.564Z [scanner] unit 125/141 night-shift/src/omega.js findings=0
+2026-12-23T18:42:25.681Z [scanner] unit 126/141 night-shift/src/reporter.js findings=1
+2026-12-23T18:42:26.786Z [scanner] unit 127/141 night-shift/src/scanner.js findings=3
+2026-12-23T18:42:27.888Z [scanner] unit 128/141 night-shift/SUBMIT-CHECKLIST.md findings=1
+2026-12-23T18:42:29.058Z [scanner] unit 129/141 night-shift/test/pull-the-plug.mjs findings=0
+2026-12-23T18:42:30.160Z [scanner] unit 130/141 night-shift/test/scanner.test.mjs findings=1
+2026-12-23T18:42:31.264Z [scanner] unit 131/141 [redacted-project]/README.md findings=0
+2026-12-23T18:42:32.332Z [scanner] unit 132/141 [redacted-project]/SUBMISSION.md findings=0
+2026-12-23T18:42:33.491Z [scanner] unit 133/141 [redacted-project]/testnet_tx.json findings=0
+2026-12-23T18:42:34.670Z [scanner] unit 134/141 superteam-800/article.md findings=0
+2026-12-23T18:42:35.828Z [scanner] unit 135/141 [redacted-project]/draft-thread.md findings=0
+2026-12-23T18:42:36.961Z [scanner] unit 136/141 [redacted-project]/draft-thread.md findings=0
+2026-12-23T18:42:38.065Z [scanner] unit 137/141 [redacted-project]/DEMO_PLAN.md findings=0
+2026-12-23T18:42:39.190Z [scanner] unit 138/141 [redacted-project]/README.md findings=0
+2026-12-23T18:42:40.384Z [scanner] unit 139/141 [redacted-project]/results/benchmark.json findings=0
+2026-12-23T18:42:41.494Z [scanner] unit 140/141 [redacted-project]/RESULTS.md findings=0
+2026-12-23T18:42:42.591Z [scanner] unit 141/141 [redacted-project] findings=1
+2026-12-23T18:42:42.598Z [reporter] morning report: [redacted-path]
+2026-12-23T18:42:42.598Z [crew] DONE units=141 findings=219 resumes=3

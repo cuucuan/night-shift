@@ -1,0 +1,239 @@
+# Redacted for public repo: private workspace paths replaced, timestamps and unit counts unchanged.
+# Night Shift morning report — run-2026-12-23T08-39-40-777Z
+
+- Target: `../`
+- Started: 2026-12-23T08:39:40.777Z
+- Finished/updated: 2026-12-23T18:42:42.591Z
+- Status: done; cycles: 141; resumes after kill: 3
+- Units scanned: 141/141
+- Findings: 219 (high: 208)
+
+## Docs drift: broken links (165)
+
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]/bot.py
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]/README.md
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/jalan-lain-20261221.md
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]/testnet_tx.json
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]/testnet_tx.py
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]/SUBMISSION.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-21-ably/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]/SUBMISSION.md
+- [high] `[redacted-path] — sandbox://workspace/quote-trade/LAPORAN.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-21-proton-telegram-trezor/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-20-arionpay-r2/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]/bot.py
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]/DEMO_PLAN.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-22-keboola-ethos/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-22-asterix-fase2/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-22-keboola-proton-fase2/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]/draft-thread.md
+- [high] `[redacted-path] — [credential:926982a0-cf3d-4375-ba4f-55947fb765b3]
+- [high] `[redacted-path] — [credential:3813d90c-eddf-4818-8ef8-94c1b6527000]
+- [high] `[redacted-path] — sandbox://workspace/delphi/final-pack2-20261210.md
+- [high] `[redacted-path] — sandbox://workspace/delphi/final-pack2-20261210.md
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]/bot.py
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]/DEMO_PLAN.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-22-keboola-ethos/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-22-asterix-fase2/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-22-keboola-proton-fase2/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]/draft-thread.md
+- [high] `[redacted-path] — [credential:926982a0-cf3d-4375-ba4f-55947fb765b3]
+- [high] `[redacted-path] — [credential:3813d90c-eddf-4818-8ef8-94c1b6527000]
+- [high] `[redacted-path] — sandbox://workspace/delphi/final-pack2-20261210.md
+- [high] `[redacted-path] — sandbox://workspace/delphi/final-pack2-20261210.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-20-uupay/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-20-furlpay/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-20-amillipay/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-20-arionpay/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-20-cryptorio/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-20-tradeaxio/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-20-bestwebby/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-20-rabbit/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-20-yarbo/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-20-tiquo/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-20-cubepath/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-20-uupay-r2/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-20-bestwebby-r2/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-20-arionpay-r2/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-20-bestwebby-r2/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-20-arionpay-r2/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-21-bossstash/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-21-bossstash-r2/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-21-amartha/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-21-puzzle/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-21-splits/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-21-zkmix/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-21-colony/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-21-szns/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-20-arionpay-r2/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-23-imtoken/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-23-quantumdex/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-23-curve/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-23-biconomy/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-23-tori/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]/bot.py
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]/DEMO_PLAN.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-22-keboola-ethos/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-22-asterix-fase2/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-22-keboola-proton-fase2/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]/draft-thread.md
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — [credential:926982a0-cf3d-4375-ba4f-55947fb765b3]
+- [high] `[redacted-path] — [credential:3813d90c-eddf-4818-8ef8-94c1b6527000]
+- [high] `[redacted-path] — sandbox://workspace/delphi/final-pack2-20261210.md
+- [high] `[redacted-path] — sandbox://workspace/delphi/final-pack2-20261210.md
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]/bot.py
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]/DEMO_PLAN.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-22-keboola-ethos/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-22-asterix-fase2/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-22-keboola-proton-fase2/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/proactivity/[redacted-project]/draft-thread.md
+- [high] `[redacted-path] — sandbox://workspace/goals/flop-testnet-250-wallet-faucet-and-voucher-chase/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/flop-testnet-250-wallet-faucet-and-voucher-chase/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-23-imtoken/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-23-quantumdex/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-23-curve/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-23-biconomy/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-23-tori/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-23-polymesh/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-23-zkmix-r2/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/bug-bounty/2026-12-23-gemini/REPORT.md
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — sandbox://workspace/goals/drafts-fun-100-wallet-sol-register-battle/[redacted-path]
+- [high] `[redacted-path] — [credential:926982a0-cf3d-4375-ba4f-55947fb765b3]
+- [high] `[redacted-path] — [credential:3813d90c-eddf-4818-8ef8-94c1b6527000]
+- [high] `[redacted-path] — sandbox://workspace/delphi/final-pack2-20261210.md
+- [high] `[redacted-path] — sandbox://workspace/delphi/final-pack2-20261210.md
+- [high] `night-shift/sample-repo/ISSUES.md` — docs/design.md
+- [high] `night-shift/sample-repo/README.md` — docs/api.md
+- [high] `night-shift/sample-repo/README.md` — CHANGELOG.md
+
+## Issue triage: TODO/FIXME (15)
+
+- [medium] `night-shift/README.md` — L17 TODO `/`FIXME` triage with severity |
+- [medium] `night-shift/README.md` — L60 TODO /FIXME)
+- [high] `night-shift/sample-repo/docs/setup.md` — L5 FIXME install step still points at the old package name.
+- [medium] `night-shift/sample-repo/docs/setup.md` — L6 TODO add Windows instructions.
+- [medium] `night-shift/sample-repo/ISSUES.md` — L3 TODO triage the flaky login test
+- [high] `night-shift/sample-repo/ISSUES.md` — L4 FIXME crash when the config file is empty
+- [medium] `night-shift/sample-repo/notes.txt` — L2 TODO rotate the demo credentials.
+- [medium] `night-shift/sample-repo/README.md` — L6 TODO document the new config flag before release.
+- [medium] `night-shift/src/reporter.js` — L29 TODO /FIXME', byKind('issue-triage')),
+- [medium] `night-shift/src/scanner.js` — L36 TODO |FIXME|XXX)\b[:\s-]*(.*)/);
+- [high] `night-shift/src/scanner.js` — L38 FIXME ' ? 'high' : 'medium';
+- [medium] `night-shift/src/scanner.js` — L44 TODO /FIXME). */
+- [medium] `night-shift/SUBMIT-CHECKLIST.md` — L10 TODO ke konstruktor aslinya, tes ulang resume | 45–90 mnt | Jangan tebak API; baca README paket terpasang dulu |
+- [high] `night-shift/test/scanner.test.mjs` — L15 FIXME as high', () => {
+- [medium] `[redacted-project] — L10 TODO triage, checkpoint resume, morning report. Tes lokal: unit 2/2, pull-the-plug SIGKILL cursor 2/5 -> resume -> 5/5 tepat sekali, PASS. Card-Guard bersih. FLOP tidak disentuh.
+
+## Missing files (39)
+
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+- [high] `[redacted-path] — listed but gone at scan time
+
+Generated autonomously by the Night Shift crew (scanner + reporter).
