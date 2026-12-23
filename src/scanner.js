@@ -21,7 +21,7 @@ export function discoverUnits(target) {
 
 function brokenLinks(root, file, text) {
   const findings = [];
-  for (const match of text.matchAll(/\[[^\]]*\]\(([^)\s]+)\)/g)) {
+  for (const match of text.matchAll(/\]\(([^)\s]+)\)/g)) {
     const href = match[1];
     if (/^(https?:|mailto:|#)/.test(href)) continue;
     const dest = resolve(dirname(join(root, file)), href.split('#')[0]);

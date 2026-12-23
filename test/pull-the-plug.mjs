@@ -13,7 +13,7 @@ const checkpoint = join(ROOT, 'state', 'checkpoint.json');
 rmSync(checkpoint, { force: true });
 
 const run = (args) => {
-  const child = spawn('node', ['index.js', ...args], { cwd: ROOT });
+  const child = spawn(process.execPath, ['index.js', ...args], { cwd: ROOT });
   let out = '';
   child.stdout.on('data', (chunk) => { out += chunk; });
   child.stderr.on('data', (chunk) => { out += chunk; });
